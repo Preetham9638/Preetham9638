@@ -1,36 +1,31 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Preetham
 =================================================================================================================================
 
-Web Developer
+Java Backend Developer
 -------------
 
-I am a Final year Electronics and Communication Engineering student
+I'm passionate about building scalable backend applications and continuously improving my software development skills through hands-on projects.
 
-with a strong passion for Machine Learning, Artificial Intelligence,
-
-and Web Development.
-
-Although my academic background is in ECE, I have consistently
-
-worked towards building my skills in Python, ML, and full-stack
-
-web technologies through self-learning and hands-on projects.
+Although my academic background is in Electronics and Communication Engineering, I have developed a strong interest in Java backend development and enjoy building real-world applications while learning modern technologies.
 
 What I work with:
 
-\- Python | Machine Learning | Data Analysis
+💻 Tech Stack
+☕ Java
+🌱 Spring Boot
+🔥 Spring Data JPA & Hibernate
+🗄️ MySQL
+🌐 REST APIs
+📦 Maven
+🧰 Git & GitHub
+🎨 HTML | CSS | JavaScript
 
-\- HTML | CSS | JavaScript
-
-\- Streamlit | Scikit-learn | Pandas | Seaborn
-
-What I am currently focused on:
-
-\- Building real-world AI/ML projects
-
-\- Developing responsive and functional websites
-
-\- Continuously improving my problem-solving skills
+What I am currently focused on
+Spring Boot
+REST API Development
+Spring Data JPA & Hibernate
+Backend Architecture
+Database Design
 
 I am actively seeking Internship and Full-Time opportunities where
 
